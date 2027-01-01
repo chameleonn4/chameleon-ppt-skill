@@ -1,0 +1,6 @@
+interface:
+  display_name: "Chameleon PPT"
+  short_description: "按我的习惯做和改 PPT：一页一件事，用图说话，说人话"
+  default_prompt: "Use $chameleon-ppt to plan, design, or revise my presentation, and check every slide before delivery."
+policy:
+  allow_implicit_invocation: true
